@@ -1,0 +1,26 @@
+{
+  "drinks": [
+    {
+      "id": "drk-1",
+      "title": "Jameson Irish Whiskey",
+      "category": "whiskey",
+      "abv": 40,
+      "volumeMl": 700,
+      "price": 89.5,
+      "inStock": true,
+      "tags": ["ireland", "oak", "triple-distilled"],
+      "bottledAt": "2025-11-10T10:00:00.000Z"
+    },
+    {
+      "id": "drk-2",
+      "title": "Kindzmarauli Red Semi-Sweet",
+      "category": "wine",
+      "abv": 11.5,
+      "volumeMl": 750,
+      "price": 34.0,
+      "inStock": true,
+      "tags": ["georgia", "saperavi", "semi-sweet"],
+      "bottledAt": "2026-02-18T14:30:00.000Z"
+    }
+  ]
+}
