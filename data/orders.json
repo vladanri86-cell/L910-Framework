@@ -1,0 +1,24 @@
+{
+  "orders": [
+    {
+      "id": "ord-1",
+      "customerName": "Алексей Смирнов",
+      "customerAge": 27,
+      "ageVerified": true,
+      "drinkIds": ["drk-1", "drk-2"],
+      "totalAmount": 123.5,
+      "revisionCount": 0,
+      "createdAt": "2026-03-01T18:15:00.000Z"
+    },
+    {
+      "id": "ord-2",
+      "customerName": "Мария Ковалёва",
+      "customerAge": 22,
+      "ageVerified": true,
+      "drinkIds": ["drk-2"],
+      "totalAmount": 34.0,
+      "revisionCount": 0,
+      "createdAt": "2026-03-02T19:40:00.000Z"
+    }
+  ]
+}
